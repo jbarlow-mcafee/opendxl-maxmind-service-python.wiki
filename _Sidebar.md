@@ -16,8 +16,7 @@
 
 **Service Methods**
 
-  * File
-    * [Host Lookup](Service-Methods#host-lookup)
+  * [Host Lookup](Service-Methods#host-lookup)
 
 **Examples**
 
