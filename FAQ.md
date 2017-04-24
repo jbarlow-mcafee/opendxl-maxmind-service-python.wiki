@@ -25,4 +25,4 @@
 
 **Q:** <a name="geoip2database">Can I use paid GeoLite2 IP databases instead of the automatically downloaded GeoLite2 database?</a>
 
->**A:** A GeoIP2 or manually downloaded GeoLite2 can be used by setting the databasePath in the dxlmaxmindservice.config. If a database is provided automatic updates will be disabled.
+>**A:** A GeoIP2 or manually downloaded GeoLite2 can be used by setting the `databasePath` in the `dxlmaxmindservice.config`. If a database is provided automatic updates will be disabled.
