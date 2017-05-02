@@ -4,7 +4,7 @@ See the navigation bar on the right for an overview of the MaxMind DXL Python se
 
 ## Overview
 
-The MaxMind DXL Python service exposes IP geo-location lookups in a MaxMind GeoLite2 or GeoIP2 database via the [Data Exchange Layer](http://www.mcafee.com/us/solutions/data-exchange-layer.aspx) (DXL) fabric.
+The MaxMind DXL Python service exposes Host/IP  Geolocation lookups in a MaxMind GeoLite2 or GeoIP2 database via the [Data Exchange Layer](http://www.mcafee.com/us/solutions/data-exchange-layer.aspx) (DXL) fabric.
 
 ## Installation
 
