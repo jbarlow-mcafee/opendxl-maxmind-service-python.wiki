@@ -33,7 +33,7 @@ with DxlClient(config) as client:
 After connecting to the DXL fabric, a _request message_ is created with a topic that targets the "host lookup" method
 of the MaxMind DXL service.
 
-The next step is to set the _payload_ of the request message. The contents of the payload include the ip address
+The next step is to set the _payload_ of the request message. The contents of the payload include the IP address
 to look up (in this case, 8.8.8.8, a google DNS IP).
 
 The final step is to perform a _synchronous request_ via the DXL fabric. If the _response message_ is not an error
