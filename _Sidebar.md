@@ -14,6 +14,10 @@
   * [Docker Support](https://opendxl.github.io/opendxl-maxmind-service-python/pydoc/docker.html)
     * (Steps to run the service in a Docker container)
 
+**Service Methods**
+
+  * [Host Lookup](Service-Methods#host-lookup)
+
 **Examples**
 
 * Basic
